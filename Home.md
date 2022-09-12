@@ -8,3 +8,5 @@ Getting involved with some devops practices led me to want to use these tools an
 
 ## Objective
 Install and configure supported games specifically to run on the Linux Development Environment of your chromebook and integrated with the chrome linux apps shortcuts without any user intervention required
+
+<i class="fa-brands fa-github"></i>
