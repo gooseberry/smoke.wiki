@@ -9,4 +9,4 @@ Getting involved with some devops practices led me to want to use these tools an
 ## Objective
 Install and configure supported games specifically to run on the Linux Development Environment of your chromebook and integrated with the chrome linux apps shortcuts without any user intervention required
 
-Check out the [Getting Started](Getting Started) Page for instructions on how to get your first game running.
+Check out the [Getting Started](Getting-Started) Page for instructions on how to get your first game running.
