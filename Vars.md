@@ -14,6 +14,7 @@ Dictionary entry describing the installation file.  The attributes listed in thi
 | **convert_filename_lowercase** | True/False | ***Required***<br />If true, all filenames will be converted to lowercase during extraction.  Otherwise, the filename cases will be preserved. |
 
 ### Example
+
 ```yaml
 installer: { 
     path: "{{ home }}/setup_file_name.exe",
@@ -22,7 +23,10 @@ installer: {
     }
 ```
 
-### Dependencies
+## Dependencies
+List of Debian packages required for the game to work or to be installed.  Each package name in this list must match exactly the Debian package name.
+
+### Example 
 
 ```yaml
 dependencies:
