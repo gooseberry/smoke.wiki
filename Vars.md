@@ -68,8 +68,6 @@ base_dir: "{{ home }}/.game_base_directory"
 directories:
     - "{{ base_dir }}/data/music"
     - "{{ base_dir }}/videos"
-    - "{{ icon_dir }}"
-    - "{{ app_dir }}"
 ```
 
 ### Sanity File
