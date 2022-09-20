@@ -10,6 +10,14 @@ This page will help you set up your chromebook to use the ansible playbooks prov
 
 ---
 
+1. Open the Chrome browser.
+2. Click on the address bar and type `chrome://flags`, then hit the Enter key.
+3. Click on the search bar and type `exo-pointer-lock`.
+4. Click on the drop-down menu next to the *Pointer lock for Linux applications* flag and select **Enabled**
+5. Click on the search bar and type `crostini-gpu-support`.
+6. Click on the drop-down meny next to the *Crostini GPU Support* flag and select **Enabled**
+7. Click on **Relaunch** at the bottom of the Chrome flags window to apply the changes and restart your Chromebook.
+
 Some of the most powerful features of your Chromebook are hidden behind something called Chrome flags. A large number of these flags are designed for testing purposes and could leave your Chromebook in an unusable state. To get the best gaming experience out of your Chromebook, this section will guide your the process of setting a couple of these flags that will help avoid some of the common problems users encounter while playing games on their Chromebooks.
 
 # Linux Development Environment - Codename: Crostini
