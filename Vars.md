@@ -4,7 +4,8 @@ Dedicated variables for every game are stored in the vars/main.yml file within t
 # Sections
 
 ## Installer
-Dictionary entry describing the installation file.  The attributes listed in this sections provide special instructions on how to handle the setup file.  If the installer is not defined or if the file indicated does not exist, the install script will skip extracting the game contents.
+Dictionary entry describing the installation file.  The attributes listed in this sections provide special instructions on how to handle the setup file.  * If the installer is not defined, the installer will fail. 
+* If the file indicated does not exist, the install script will skip extracting the game contents.
 
 ### Parameters
 | Key | Value | Comment |
