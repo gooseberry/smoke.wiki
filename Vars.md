@@ -62,7 +62,14 @@ Defines the root path on the system where the game files should be installed.  F
 base_dir: "{{ home }}/.game_base_directory"
 ```
 
-### Directories
+## Directories
+
+<dl>
+  <dt>✔️ OPTIONAL</dt>
+  <dd><i>If dependencies is not defined or there are no packages listed, the ansible playbook will proceed without installing or verifying any packages on the system.</i></dd>
+</dl>
+
+### Example
 
 ```yaml
 directories:
@@ -70,13 +77,28 @@ directories:
     - "{{ base_dir }}/videos"
 ```
 
-### Sanity File
+## Sanity File
+
+<dl>
+  <dt>⚠️ REQUIRED</dt>
+  <dd><i>If the installer is not defined, the installer will fail.</i></dd>
+  <dd><i>If the file indicated does not exist, the install task will skip extracting the game contents.</i></dd>
+</dl>
+
+### Example
 
 ```yaml
 sanity_file: "{{ base_dir }}/data/file1.txt"
 ```
 
-### Game Files
+## Game Files
+
+<dl>
+  <dt>✔️ OPTIONAL</dt>
+  <dd><i>If dependencies is not defined or there are no packages listed, the ansible playbook will proceed without installing or verifying any packages on the system.</i></dd>
+</dl>
+
+### Example
 
 ```yaml
 game_files:
@@ -86,13 +108,25 @@ game_files:
 
 ### CD Images
 
+<dl>
+  <dt>✔️ OPTIONAL</dt>
+  <dd><i>If dependencies is not defined or there are no packages listed, the ansible playbook will proceed without installing or verifying any packages on the system.</i></dd>
+</dl>
+
+### Example
+
 ```yaml
 cd_images:
   - { bin: "app/cd1.bin", cue: "app/cd1.cue", dest: "{{ base_dir }}/game1/music/" }
   - { bin: "app/cd2.bin", cue: "app/cd2.cue", dest: "{{ base_dir }}/game2/music/" }
 ```
 
-### Additional Resources *Optional*
+### Additional Resources 
+
+<dl>
+  <dt>✔️ OPTIONAL</dt>
+  <dd><i>If dependencies is not defined or there are no packages listed, the ansible playbook will proceed without installing or verifying any packages on the system.</i></dd>
+</dl>
 
 
 # Examples
