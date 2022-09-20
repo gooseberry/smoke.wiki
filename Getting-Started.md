@@ -4,7 +4,7 @@ This page will help you set up your chromebook to use the ansible playbooks prov
 
 ---
 <dl>
-  <dt>ℹ️ Info</dt>
+  <dt>ℹ️ INFO</dt>
   <dd><i>Follow the instructions in this section to get your system up and running.  Below the instructions, you will find the details what each step in this guide does.</i></dd>
 </dl>
 
@@ -27,7 +27,7 @@ This page will help you set up your chromebook to use the ansible playbooks prov
 1. Follow the steps on the screen.
 
 <dl>
-  <dt>✔️ Tip</dt>
+  <dt>✔️ TIP</dt>
   <dd><i>The default space setting for LDE is 10G.  You may need more hard drive space if you intend to install many games.</i></dd>
 </dl>
 
