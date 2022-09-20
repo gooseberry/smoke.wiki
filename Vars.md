@@ -4,6 +4,8 @@ Dedicated variables for every game are stored in the vars/main.yml file within t
 # Parameters
 
 ## Installer
+Dictionary entry describing the installation file.
+
 | Key | Value | Comment |
 |:--|:--|:--|
 | **path** | /full/path/to/file.exe | ***Required*** <br />Enter the full path of the setup file.  The install will fail without this field. |
