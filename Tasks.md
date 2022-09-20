@@ -3,7 +3,7 @@ Each game task should contain three separate sections: the game engine, the inst
 # Game Engine Block
 This section should only be filled for special instructions to install a game engine.  Possible tasks in this section includes:
 * Adding *contrib* or *non-free* repositories
-* Installing the latest version of *ScummVM* from the [ScummVM](https://scummvm.org) website.
+* Installing the latest version of *ScummVM* from the [ScummVM 🔗](https://scummvm.org) website.
 * Installing a specific game engine not included in the Debian repository (e.g. QuakeSpasm-Spiked)
 
 # Install Game Block
