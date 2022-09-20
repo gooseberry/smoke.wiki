@@ -9,8 +9,8 @@ Dedicated variables for every game are stored in the vars/main.yml file within t
 
 ```yaml
 installer: { 
-    path: "{{ home }}/setup_quake_the_offering_2.0.0.6.exe",
-    sha1sum: 482866072af20cd730b3ce7fc69606a63db83cad,
+    path: "{{ home }}/setup_file_name.exe",
+    sha1sum: #####,
     convert_filename_lowercase: True
     }
 ```
@@ -18,14 +18,8 @@ installer: {
 ### Dependencies
 ```yaml
 dependencies:
-    - libopusfile0
-    - libmad0
-    - libsdl2-2.0-0
-    - bchunk
-    - mesa-utils
-    - vorbis-tools
-    - unzip
-    - innoextract
+    - package-1
+    - package-2
 ```
 
 ### Base Directory *Required*
