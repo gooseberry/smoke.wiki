@@ -1,5 +1,5 @@
 ### [[Home]]
 ### [[Getting Started]]
-### [[Game Roles]]
+### Game Roles
 * [[Vars]]
 * [[Tasks]]
