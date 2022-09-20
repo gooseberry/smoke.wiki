@@ -1,5 +1,6 @@
 ### [[Home]]
 ### [[Set Up]]
-### Game Roles
+### [[Supported Games]]
+### [[Under the Hood]]
 * [[Vars]]
 * [[Tasks]]
