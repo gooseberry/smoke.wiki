@@ -1,6 +1,4 @@
-#[Home](Home)
-
-#[Getting Started](Getting-Started)
-
-#[Game Roles](Game-Roles)
-##[Vars](Vars)
+* [Home](Home)
+* [Getting Started](Getting-Started)
+* [Game Roles](Game-Roles)
+  * [Vars](Vars)
