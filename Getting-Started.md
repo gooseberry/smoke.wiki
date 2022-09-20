@@ -28,6 +28,19 @@
   <dd><i>The default space setting for LDE is 10G.  You may need more hard drive space if you intend to install many games.</i></dd>
 </dl>
 
+# Part Three: Installing Ansible and cloning Smoke
+Once LDE is fully deployed, you will be presented with a terminal screen.  From this screen, paste the following lines to complete the installation of the Smoke tools.
+
+    sudo apt-get update && sudo apt-get upgrade -y
+    sudo apt-get install python3-pip
+    export PATH=$PATH:~/.local/bin
+    python3 -m pip install --user ansible
+    mkdir ~/git
+    cd ~/git
+    git clone https://github.com/gooseberry/smoke.git
+
+The commands will take a few minutes to complete.  Once this step is done, you're all set to start installing any of the support GOG.com games onto your Chromebook.  Head on over to the [Games Page] to get started.
+
 Some of the most powerful features of your Chromebook are hidden behind something called Chrome flags. A large number of these flags are designed for testing purposes and could leave your Chromebook in an unusable state. To get the best gaming experience out of your Chromebook, this section will guide your the process of setting a couple of these flags that will help avoid some of the common problems users encounter while playing games on their Chromebooks.
 
 # Linux Development Environment - Codename: Crostini
