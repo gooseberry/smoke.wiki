@@ -1,4 +1,3 @@
-# Synopsis
 Dedicated variables for every game are stored in the vars/main.yml file within the games specific roles directory.
 
 # Sections
