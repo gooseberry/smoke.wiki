@@ -1,6 +1,3 @@
-This page will help you set up your chromebook to use the ansible playbooks provided in this repository.  
-
-# Step by step Guide
 
 ---
 <dl>
