@@ -11,7 +11,9 @@ Smoke is designed to quickly install GOG.com games on the virtual Linux environm
 # Contents
 Browse through the contents of this wiki to find detailed guides for how to [[Set up]] your environment including tips on how to automate and standardize your Linux environment to get Smoke up and running quickly, even after deleting your Linux images.  Once you finish setting up your system, check out the list of [[supported Games]] to see how to get them up and running in no time, or have a look [[Under the Hood]] to gain an understanding of how the Ansible roles and playbooks are linked together to make all this happen.
 
-### [[Home]]
-### [[Set up]]
-### [[Supported Games]]
-### [[Under the Hood]]
+## Table of Contents
+
+* [[Home]]
+* [[Set up]]
+* [[Supported Games]]
+* [[Under the Hood]]
