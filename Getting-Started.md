@@ -7,7 +7,7 @@
 
 ---
 
-## Part One: Set Chrome flags
+# Part One: Set Chrome flags
 1. Open the Chrome browser.
 1. Click on the address bar and type `chrome://flags`, then hit the Enter key.
 1. Click on the search bar and type `exo-pointer-lock`.
@@ -16,7 +16,7 @@
 1. Click on the drop-down meny next to the *Crostini GPU Support* flag and select **Enabled**
 1. Click on **Relaunch** at the bottom of the Chrome flags window to apply the changes and restart your Chromebook.
 
-## Part Two: Enable and Launch Linux Development Environment (LDE)
+# Part Two: Enable and Launch Linux Development Environment (LDE)
 1. At the bottom right, click on the time.
 1. Click on the settings Icon ⚙️.
 1. Expand the **Advanced** option and click on **Developers**
