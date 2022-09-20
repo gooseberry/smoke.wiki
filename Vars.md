@@ -3,13 +3,14 @@ Dedicated variables for every game are stored in the vars/main.yml file within t
 
 # Parameters
 
-### Installer
+## Installer
 | Key | Value | Comment |
 |:--|:--|:--|
-| **path** | /full/path/to/file.exe | ***Required*** <br />Enter the full path of the setup file.  The install will fail without this field.<br />**Example**<br />`path: "{{ home }}/setup_file_name.exe"` |
+| **path** | /full/path/to/file.exe | ***Required*** <br />Enter the full path of the setup file.  The install will fail without this field. |
 | **sha1sum** | *string of characters* | ***Not Used***|
-| **convert_filename_lowercase** | True/False | ***Required***<br />If true, all filenames will be converted to lowercase during extraction.  Otherwise, the filename cases will be preserved.<br />**Example**<br />`convert_filename_lowercase: True` |
+| **convert_filename_lowercase** | True/False | ***Required***<br />If true, all filenames will be converted to lowercase during extraction.  Otherwise, the filename cases will be preserved. |
 
+###Example
 ```yaml
 installer: { 
     path: "{{ home }}/setup_file_name.exe",
