@@ -4,10 +4,11 @@ Dedicated variables for every game are stored in the vars/main.yml file within t
 # Sections
 
 ## Installer
+**This field is mandatory**
 Dictionary entry describing the installation file.  The attributes listed in this sections provide special instructions on how to handle the setup file.  
 
 * If the installer is not defined, the installer will fail. 
-* If the file indicated does not exist, the install script will skip extracting the game contents.
+* If the file indicated does not exist, the install task will skip extracting the game contents.
 
 ### Parameters
 | Key | Value | Comment |
@@ -28,6 +29,8 @@ installer: {
 
 ## Dependencies
 List of Debian packages required for the game to work or to be installed.  Each package name in this list must match exactly the Debian package name.
+
+* If dependencies is not defined or there are no packages listed, the ansible playbook will proceed without installing or verifying any packages on the system.
 
 ### Example 
 
