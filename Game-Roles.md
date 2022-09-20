@@ -5,8 +5,7 @@ Dedicated variables for every game are stored in the vars/main.yml file within t
 
 ## Format
 
-### Install file *Required*
-#### Sample
+### Installer
 
 ```yaml
 installer: { 
