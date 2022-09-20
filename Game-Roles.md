@@ -15,7 +15,18 @@ installer: {
     }
 ```
 
-### Dependencies *Required*
+### Dependencies
+```yaml
+dependencies:
+    - libopusfile0
+    - libmad0
+    - libsdl2-2.0-0
+    - bchunk
+    - mesa-utils
+    - vorbis-tools
+    - unzip
+    - innoextract
+```
 
 ### Base Directory *Required*
 
