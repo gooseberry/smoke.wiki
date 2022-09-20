@@ -10,7 +10,7 @@ Dedicated variables for every game are stored in the vars/main.yml file within t
 | **sha1sum** | *string of characters* | ***Not Used***|
 | **convert_filename_lowercase** | True/False | ***Required***<br />If true, all filenames will be converted to lowercase during extraction.  Otherwise, the filename cases will be preserved. |
 
-###Example
+### Example
 ```yaml
 installer: { 
     path: "{{ home }}/setup_file_name.exe",
