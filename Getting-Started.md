@@ -3,8 +3,8 @@ This page will help you set up your chromebook to use the ansible playbooks prov
 # Step by step Guide
 
 <dl>
-  <dt>ℹ️ Info </dt>
-  <dd>Follow the instructions in this section to get your system up and running.  Below the instructions, you will find the details what each step in this guide does.</dd>
+  <dt>☑️ Tip </dt>
+  <dd>*Follow the instructions in this section to get your system up and running.  Below the instructions, you will find the details what each step in this guide does.*</dd>
 </dl>
 
 Some of the most powerful features of your Chromebook are hidden behind something called Chrome flags. A large number of these flags are designed for testing purposes and could leave your Chromebook in an unusable state. To get the best gaming experience out of your Chromebook, this section will guide your the process of setting a couple of these flags that will help avoid some of the common problems users encounter while playing games on their Chromebooks.
