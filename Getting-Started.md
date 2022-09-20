@@ -4,8 +4,9 @@ This page will help you set up your chromebook to use the ansible playbooks prov
 
 ---------------------------
 
-| ℹ️ **Info** | *Follow the instructions in this section to get your system up and running.  Below the instructions, you will find the details what each step in this guide does.*|
 |-|-|
+| ℹ️ **Info** | *Follow the instructions in this section to get your system up and running.  Below the instructions, you will find the details what each step in this guide does.*|
+
 
 ---------------------------
 
