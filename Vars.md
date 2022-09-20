@@ -47,7 +47,16 @@ dependencies:
     - package-2
 ```
 
-### Base Directory
+## Base Directory
+
+<dl>
+  <dt>💡 QUICK TIP</dt>
+  <dd><i>Base Directory is not used in the install task.  This field is provided to simplify the variables and reduce potential repetition.</i></dd>
+</dl>
+
+Defines the root path on the system where the game files should be installed.  For a typical installation, the game file structure will be replicated in this directory.
+
+### Example 
 
 ```yaml
 base_dir: "{{ home }}/.game_base_directory"
