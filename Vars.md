@@ -34,7 +34,10 @@ installer: {
 ## Dependencies
 List of Debian packages required for the game to work or to be installed.  Each package name in this list must match exactly the Debian package name.
 
-* If dependencies is not defined or there are no packages listed, the ansible playbook will proceed without installing or verifying any packages on the system.
+<dl>
+  <dt>✔️ OPTIONAL</dt>
+  <dd><i>If dependencies is not defined or there are no packages listed, the ansible playbook will proceed without installing or verifying any packages on the system.</i></dd>
+</dl>
 
 ### Example 
 
