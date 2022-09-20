@@ -6,6 +6,15 @@ Dedicated variables for every game are stored in the vars/main.yml file within t
 ## Format
 
 ### Install file *Required*
+#### Sample
+
+```yaml
+installer: { 
+    path: "{{ home }}/setup_quake_the_offering_2.0.0.6.exe",
+    sha1sum: 482866072af20cd730b3ce7fc69606a63db83cad,
+    convert_filename_lowercase: True
+    }
+```
 
 ### Dependencies *Required*
 
