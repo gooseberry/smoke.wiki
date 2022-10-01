@@ -1,6 +1,7 @@
 ### [[Home]]
 ### [[Supported Games]]
 * [[Descent II]]
+* [[The Dig]]
 ### [[Under the Hood]]
 * [[Vars]]
 * [[Tasks]]
