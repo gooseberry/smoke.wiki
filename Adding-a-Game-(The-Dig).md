@@ -1,6 +1,6 @@
 How do I create an installer for a game?
 
-***Note:** The guide on this page walks you through the process of creating an installer for [The Dig <i class="fas fa-external-link-alt"></i>](https://www.gog.com/game/the_dig) using the [ScummVM <i class="fas fa-external-link-alt"></i>](https://scummvm.org).*
+***Note:** The guide on this page walks you through the process of creating an installer for [The Dig](https://www.gog.com/game/the_dig) using the [ScummVM <i class="fas fa-external-link-alt"></i>](https://scummvm.org).*
 
 
 # Information collection
@@ -20,8 +20,7 @@ If you haven't already done so, create a fork of the smoke project into your own
 ### Creating a new branch for The Dig
 In our example here, the commands below will create a branch called **new-game-the-dig** and switch our local git repository to this branch.  Following this, we'll sync up our new branch to the GitHub website so we can recover our work.
 
-When creating a branch, select a meaningful name that describes what you are trying to achieve so that it's easier for other to figure out and to help you out if you don't work on the project for some time.
-{: .notice--info}
+***When creating a branch, select a meaningful name that describes what you are trying to achieve so that it's easier for other to figure out and to help you out if you don't work on the project for some time.***
 
 ~~~bash
 git checkout -b "new-game-the-dig"
