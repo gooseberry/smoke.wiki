@@ -1,30 +1,4 @@
----
-title: "The Dig"
-permalink: /games/dig/
-excerpt: "The Dig is a brilliant experience that dives us masterfully in a strange, but beautiful alien world, full of secrets and surprises.  The game with such an amazing soundtrack that it was released on CD and is available in record stores as we speak.  The Dig is a masterpiece in gaming, and a work of art."
-toc: false
-header:
-  overlay_image: /assets/images/dig_header.png
-  teaser: assets/images/dig_teaser.png
-  actions:
-    - label: "Store Page"
-      url: "https://gog.com/game/the_dig"
-gallery:
-  - url: /assets/images/dig-screen1.png
-    image_path: assets/images/dig-screen1-th.png
-    image_alt: "Screenshot 1"
-  - url: /assets/images/dig-screen2.png
-    image_path: assets/images/dig-screen2-th.png
-    image_alt: "Screenshot 2"
-  - url: /assets/images/dig-screen3.png
-    image_path: assets/images/dig-screen3-th.png
-    image_alt: "Screenshot 3"
----
-
-{% include gallery caption="Screenshots from the game on an ASUS Flip C434 running Chrome OS 105 with Crostini." %}
-
-This install method was last tested on 2022-09-15 ont Chrome 105.
-{: .notice--info}
+*This install method was last tested on 2022-09-15 ont Chrome 105.*
 
 # Requirements
 If you haven't yet installed smoke, head on over to the [[Home]] page for instructions.  You'll find instructions on how to get your ChromeOS device ready to install this game.  After you've done that, follow the instructions below to get the game installed.
