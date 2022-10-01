@@ -1,5 +1,4 @@
 ### [[Home]]
-### [[Set Up]]
 ### [[Supported Games]]
 * [[Descent II]]
 ### [[Under the Hood]]
