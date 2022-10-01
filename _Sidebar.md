@@ -1,7 +1,7 @@
 ### [[Home]]
 ### [[Set Up]]
 ### [[Supported Games]]
-* [[Descent 2]]
+* [[Descent II]]
 ### [[Under the Hood]]
 * [[Vars]]
 * [[Tasks]]
