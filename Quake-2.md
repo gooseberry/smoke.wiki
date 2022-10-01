@@ -16,8 +16,7 @@ cd ~/git/smoke
 ansible-playbook -i hosts quake2.yml
 ~~~
 
-These instructions work only if you followed the steps outlined in the [[Home]] page.  If you cloned the smoke repository into a different location, you will need to run the command from that directory.
-{: .notice}
+*These instructions work only if you followed the steps outlined in the [[Home]] page.  If you cloned the smoke repository into a different location, you will need to run the command from that directory.*
 
 The installation script will take a few minutes to complete.  Once the it's done, you can start the game by clicking on the *Quake 2* from the ChromeOS Application Launcher.  The icon will be located in a group labelled *Linux apps*.  Have Fun!
 
