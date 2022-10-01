@@ -1,7 +1,7 @@
 How do I create an installer for a game?
 
-Note: The guide on this page walks you through the process of creating an installer for [The Dig <i class="fas fa-external-link-alt"></i>](https://www.gog.com/game/the_dig) using the [ScummVM <i class="fas fa-external-link-alt"></i>](https://scummvm.org).
-{: .notice--info}
+***Note:** The guide on this page walks you through the process of creating an installer for [The Dig <i class="fas fa-external-link-alt"></i>](https://www.gog.com/game/the_dig) using the [ScummVM <i class="fas fa-external-link-alt"></i>](https://scummvm.org).*
+
 
 # Information collection
 
