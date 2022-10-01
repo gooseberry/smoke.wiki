@@ -2,7 +2,7 @@
 ### [[Supported Games]]
 * [[Descent II]]
 * [[The Dig]]
-* [[Epic Pinball]
+* [[Epic Pinball]]
 * [[Indiana Jones and the Fate of Atlantis]]
 * [[Quake 2]]
 * [[Quake]]
