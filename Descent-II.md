@@ -1,5 +1,5 @@
 # Requirements
-If you haven't yet installed smoke, head on over to the [[Home]] page for instructions on how to get Smoke running on your Chromebook.  You'll find instructions on how to get your ChromeOS device ready to install this game.  After you've done that, follow the instructions below to get the game installed.
+If you haven't yet installed smoke, head on over to the [Getting Started](Home#Getting-started) for instructions on how to get Smoke running on your Chromebook.  You'll find instructions on how to get your ChromeOS device ready to install this game.  After you've done that, follow the instructions below to get the game installed.
 
 # Instructions
 
