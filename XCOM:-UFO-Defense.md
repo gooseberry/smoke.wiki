@@ -24,3 +24,13 @@ The installation script will take a few minutes to complete.  Once the it's done
 This game runs on the OpenXcom game engine.  Check out the OpenXcom section of this site to see how *Smoke* integrates these games with your system. Also have a look at the official OpenXcom website to get more information about how this game engine works.
 
 [OpenXcom <i class="fas fa-external-link-alt"></i>](https://openxcom.org/)
+
+# Known Issues
+
+## No Mouse pointer lock on Fullscreen
+If set to fullscreen, OpenXcom will render behind the ChromeOS shelf.  This has two effects:
+
+1. The bottom portion of the XCOM screen is not visible.
+2. OpenXcom will lose the pointer lock if the mouse pointer goes to the bottom of the screen.
+
+To get around these problems, Smoke configures OpenXcom to run in windowed mode and shrinks the screen height by 100 pixels to avoid overlap with the ChromeOS shelf.
