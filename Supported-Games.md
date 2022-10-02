@@ -25,9 +25,9 @@ ansible-playbook -i hosts doom.yml
 |:--|:--|:--|:--|:--|
 | Descent II | setup_descent_2_1.1_(16596).exe | `ansible-playbook -i hosts descent2.yml` | [[DXX-Rebirth]] | D2X-Rebirth |
 | The Dig | the_dig_en_gog_2_20100.sh | `ansible-playbook -i hosts dig.yml`| [[ScummVM]] | The Dig |
-| Doom II | setup_doom_ii_with_master_levels_1.9_(28044).exe | `ansible-playbook -i hosts doom_2.yml | [[GZDoom]] | Doom II |
-| Epic Pinball: The Complete Collection | epic_pinball_the_complete_collection_en_1_0_16760.sh | `ansible-playbooks -i hosts epic_pinball.yml | [[DOSBox]] | Epic Pinball |
-| Final Doom | setup_final_doom_1.9_(28044).exe | `ansible-playbook -i hosts final_doom.yml | [[GZDoom]] | Final Doom - TNT:Evilution *and* Final Doom - The Plutonia Experiment |
+| Doom II | setup_doom_ii_with_master_levels_1.9_(28044).exe | `ansible-playbook -i hosts doom_2.yml` | [[GZDoom]] | Doom II |
+| Epic Pinball: The Complete Collection | epic_pinball_the_complete_collection_en_1_0_16760.sh | `ansible-playbooks -i hosts epic_pinball.yml` | [[DOSBox]] | Epic Pinball |
+| Final Doom | setup_final_doom_1.9_(28044).exe | `ansible-playbook -i hosts final_doom.yml` | [[GZDoom]] | Final Doom - TNT:Evilution *and* Final Doom - The Plutonia Experiment |
 
 The installation script will take a few minutes to complete.  Once the it's done, you can start the game by clicking on the *The Ultimate Doom* from the ChromeOS Application Launcher.  The icon will be located in a group labelled *Linux apps*.  Have Fun!
 
