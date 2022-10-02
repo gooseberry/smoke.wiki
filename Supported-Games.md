@@ -21,8 +21,8 @@ ansible-playbook -i hosts doom.yml
 
 ## Supported Games
 
-| Game | Install File | Ansible Playbook | Game Engine | ChromeOS App |
-|:--|:--|:--|:--|:--|
+| Game | Install File | Ansible Playbook | Game Engine |
+|:--|:--|:--|:--|
 | Descent II | setup_descent_2_1.1_(16596).exe | descent2.yml | [[DXX-Rebirth]] |
 | The Dig | the_dig_en_gog_2_20100.sh | dig.yml | [[ScummVM]] |
 | Doom II | setup_doom_ii_with_master_levels_1.9_(28044).exe | doom_2.yml | [[GZDoom]] |
