@@ -1,3 +1,40 @@
+*This install method was last tested on 2022-10-02 on Chrome 105.*
+
+# Requirements
+If you haven't yet installed smoke, head on over to the [[Home]] page for instructions on how to get Smoke running on your Chromebook.  You'll find instructions on how to get your ChromeOS device ready to install this game.  After you've done that, follow the instructions below to get the game installed.
+
+# Instructions
+After smoke is installed, you can install any of the supported games by following the steps below.  
+
+1. Open the Chrome browser App and go to your [GOG Library](https://www.gog.com/en/account)
+1. Select *The Ultimate Doom* from your library to expand the download options.
+1. Click on the link under *DOWNLOAD OFFLINE BACKUP GAME INSTALLERS*.  This will download **setup_the_ultimate_doom_1.9_(28044).exe** to your **Downloads** folder.
+1. Once the download completes, open the **Files** app and browse to the **Downloads** folder.
+1. Drag the installer into the **Linux files** folder to copy it to your **crostini** home directory.
+1. Start the Terminal App.
+1. Copy and paste the following two commands onto the terminal to install **The Ultimate Doom**.
+
+~~~bash
+cd ~/git/smoke
+ansible-playbook -i hosts doom.yml
+~~~
+
+## Supported Games
+
+| Game | Install File | Ansible command | Game Engine | ChromeOS App |
+|:--|:--|:--|:--|:--|
+| Descent II | setup_descent_2_1.1_(16596).exe | `ansible-playbook -i hosts descent2.yml` | [[DXX-Rebirth]] | D2X-Rebirth |
+| The Dig | the_dig_en_gog_2_20100.sh | `ansible-playbook -i hosts dig.yml`| [[ScummVM]] | The Dig |
+
+The installation script will take a few minutes to complete.  Once the it's done, you can start the game by clicking on the *The Ultimate Doom* from the ChromeOS Application Launcher.  The icon will be located in a group labelled *Linux apps*.  Have Fun!
+
+# Additional Information
+This game runs on the GZDoom game engine.  Check out the GZDoom section of this site to see how *Smoke* integrates these games with your system. Also have a look at the official GZDoom website to get more information about how this game engine works.
+
+[GZDoom](https://zdoom.org/downloads)
+
+
+
 ## [[Descent II]]
 Descent 2, like its predecessor, brings the idea of 6 degrees of freedom (6dof) to the first person genre.  Fast-paced 3 dimensional mazes that are filled with traps and robots intent on killing anything that moves create an environment designed to leave you lost and wondering which side is up while frantically fighting to stay alive.
 
