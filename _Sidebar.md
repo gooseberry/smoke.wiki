@@ -3,6 +3,7 @@
 * [[Descent II]]
 * [[The Dig]]
 * [[Epic Pinball]]
+* [[Gabriel Knight: Sins of the Fathers]]
 * [[Indiana Jones and the Fate of Atlantis]]
 * [[Quake 2]]
 * [[Quake]]
