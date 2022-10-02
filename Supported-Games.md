@@ -7,6 +7,8 @@ The Dig is a brilliant experience that dives us masterfully in a strange, but be
 ## [[Epic Pinball]]
 This game rocks, starting with the awesome music, through the graphics and the great collection of intuitive tables such as the tribute to Epic's first game, Jill of the Jungle, with a table called 'Jungle Pinball'.  They would later develop Extreme Pinball which is a fast paced, surrealistic pinball game.
 
+## [[Gabriel Knight: Sins of the Fathers]]
+
 ## [[Indiana Jones and the Fate of Atlantis]]
 Indiana Jones and the Fate of Atlantis stands out as an example of how an adventure game should be made.  With multiple paths to complete the game, adding a ton of replay value.  A plot better than any of the movies, and some of the best puzzles in the whole genre.  A well used licensed game.
 
