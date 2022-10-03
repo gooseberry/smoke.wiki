@@ -6,7 +6,10 @@ If you haven't yet installed smoke, head on over to the [[Home]] page for instru
 # Instructions
 After smoke is installed, you can install any of the supported games by following the steps below.  
 
-1. Open the Chrome browser App and go to your [GOG Library](https://www.gog.com/en/account)
+1. Download the installer for the game you wish to install from your [GOG Library](https://www.gog.com/en/account).
+
+   Always download the *Linux* version of the installer when available.  If there is no Linux version, the scripts will look for the offline backup installers.  
+
 1. Select *The Ultimate Doom* from your library to expand the download options.
 1. Click on the link under *DOWNLOAD OFFLINE BACKUP GAME INSTALLERS*.  This will download **setup_the_ultimate_doom_1.9_(28044).exe** to your **Downloads** folder.
 1. Once the download completes, open the **Files** app and browse to the **Downloads** folder.
