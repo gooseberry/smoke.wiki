@@ -31,11 +31,11 @@ ansible-playbook -i hosts doom.yml
 | Gabriel Knight: Sins of the Fathers | setup_gabriel_knight_-sins_of_the_fathers_1.1(20239).exe | gk1.yml | [[ScummVM]] |
 | Heretic: Shadow of the Serpent Riders | setup_heretic_shadow_of_the_serpent_riders_1.3_(42801).exe | heretic.yml | [[GZDoom]] |
 | Hexen: Beyond Heretic | setup_hexen_beyond_heretic_1.1_(42801).exe | hexen.yml | [[GZDoom]] |
-| Indiana Jones and the Fate of Atlantis | indiana_jones_and_the_fate_of_atlantis_en_gog_2_20145.sh | indiana_jones_and_the_fate_of_atlantis.yml | [[ScummVM]] |
+| Indiana Jones and the Fate of Atlantis | indiana_jones_and_the_fate_of_atlantis_en_gog_2_20145.sh | atlantis.yml | [[ScummVM]] |
 | The Original Strife: Veteran Edition | the_original_strife_veteran_edition_1_1_1_43197.sh | strife.yml | [[GZDoom]] |
 | Quake 2 | setup_quake2_quad_damage_2.0.0.3.exe | quake2.yml | [[Yamagi]] |
 | Quake | setup_quake_the_offering_2.0.0.6.exe | quake.yml | [[QuakeSpasm-Spiked]] |
-| Sam & Max: Hit the Road | sam_and_max_hit_the_road_en_gog_2_20100.sh | sam_and_max_hit_the_road.yml | [[ScummVM]] |
+| Sam & Max: Hit the Road | sam_and_max_hit_the_road_en_gog_2_20100.sh | samnmax.yml | [[ScummVM]] |
 | Screamer 2 | setup_screamer2_2.0.0.1.exe | screamer2.yml | [[DOSBox]] |
 | Theme Hospital | setup_theme_hospital_v3_(28027).exe | theme_hospital.yml | [[CorsixTH]] |
 | Star Wars: Tie Fighter Collector's CD-ROM (1995) | gog_star_wars_tie_fighter_special_edition_2.1.0.3.sh | tie_fighter.yml | [[DOSBox]] |
