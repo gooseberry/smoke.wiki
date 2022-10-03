@@ -21,7 +21,7 @@ ansible-playbook -i hosts doom.yml
 
 ## Supported Games
 
-| Game | Install File | Ansible Playbook | Game Engine |
+| Game | Supported Installer | Ansible Playbook | Game Engine |
 |:--|:--|:--|:--|
 | Descent II | setup_descent_2_1.1_(16596).exe | descent2.yml | [[DXX-Rebirth]] |
 | The Dig | the_dig_en_gog_2_20100.sh | dig.yml | [[ScummVM]] |
@@ -29,6 +29,20 @@ ansible-playbook -i hosts doom.yml
 | Epic Pinball: The Complete Collection | epic_pinball_the_complete_collection_en_1_0_16760.sh | epic_pinball.yml | [[DOSBox]] |
 | Final Doom | setup_final_doom_1.9_(28044).exe | final_doom.yml | [[GZDoom]] |
 | Gabriel Knight: Sins of the Fathers | setup_gabriel_knight_-sins_of_the_fathers_1.1(20239).exe | gk1.yml | [[ScummVM]] |
+| Heretic: Shadow of the Serpent Riders | setup_heretic_shadow_of_the_serpent_riders_1.3_(42801).exe | heretic.yml | [[GZDoom]] |
+| Hexen: Beyond Heretic | setup_hexen_beyond_heretic_1.1_(42801).exe | hexen.yml | [[GZDoom]] |
+| Indiana Jones and the Fate of Atlantis | indiana_jones_and_the_fate_of_atlantis_en_gog_2_20145.sh | indiana_jones_and_the_fate_of_atlantis.yml | [[ScummVM]] |
+| The Original Strife: Veteran Edition | the_original_strife_veteran_edition_1_1_1_43197.sh | strife.yml | [[GZDoom]] |
+| Quake 2 | setup_quake2_quad_damage_2.0.0.3.exe | quake2.yml | [[Yamagi]] |
+| Quake | setup_quake_the_offering_2.0.0.6.exe | quake.yml | [[QuakeSpasm-Spiked]] |
+| Sam & Max: Hit the Road | sam_and_max_hit_the_road_en_gog_2_20100.sh | sam_and_max_hit_the_road.yml | [[ScummVM]] |
+| Screamer 2 | setup_screamer2_2.0.0.1.exe | screamer2.yml | [[DOSBox]] |
+| Theme Hospital | setup_theme_hospital_v3_(28027).exe | theme_hospital.yml | [[CorsixTH]] |
+| Star Wars: Tie Fighter Collector's CD-ROM (1995) | gog_star_wars_tie_fighter_special_edition_2.1.0.3.sh | tie_fighter.yml | [[DOSBox]] |
+| Torchlight II | gog_torchlight_2_2.0.0.2.sh | torchlight2.yml | [[Native]] |
+| The Ultimate Doom | setup_the_ultimate_doom_1.9_(28044).exe | doom.yml | [[GZDoom]] |
+| XCOM: UFO Defense | setup_x-com_ufo_defense_1.2_(28046).exe | xcom_ufo_defense.yml | [[OpenXcom]] |
+| XCOM: Terror from the Deep | setup_x-com_terror_from_the_deep_2.1_(28046).exe | xcom_tftd.yml | [[OpenXcom]] |
 
 The installation script will take a few minutes to complete.  Once the it's done, you can start the game by clicking on the *The Ultimate Doom* from the ChromeOS Application Launcher.  The icon will be located in a group labelled *Linux apps*.  Have Fun!
 
