@@ -23,6 +23,7 @@
 * [[XCOM: Terror from the Deep]]
 ### [[Game Engines]]
 * [[DOSBox]]
+* [[DXX-Rebirth]]
 * [[GZDoom]]
 * [[Native]]
 * [[OpenXcom]]
