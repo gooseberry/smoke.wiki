@@ -1,7 +1,5 @@
 # Description
-Smoke is a project with the goal to automate and configure the installation of various [GOG.com](https://gog.com) games on a ChromeOS device.  The project aims to remove the need for interaction and will take extra steps to configure game assets to work with modern open-source engines when available.
-
-Smoke calls a series of automation task through a platform called [Ansible](https://docs.ansible.com) to setup the Linux Development Environment (LDE) of a Chromebook to a known working state for the selected game.  While similar to other projects like [Lutris](https://lutris.net/), this project's focus lies strictly in getting the games installed and running.  There is no plan to build a launcher or a gui around these scripts.
+Smoke is a project with the goal to automate and configure the installation of various [GOG.com](https://gog.com) games on a ChromeOS device.  The project works by calling a series of automated tasks through a tool called [Ansible](https://docs.ansible.com) to configure the Linux Development Environment (LDE) of a Chromebook to a known working state for the selected game.  Start by reading the [[Getting Started]], then check out the [[Supported Games]] for the final steps to get your specific game running.
 
 ## Features
 
