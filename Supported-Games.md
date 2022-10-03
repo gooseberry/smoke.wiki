@@ -24,8 +24,11 @@ After smoke is installed, you can install any of the supported games by followin
 
        ansible-playbook - i hosts descent2.yml
 
+The installation script will take a few minutes to complete.  Once the it's done, you can start the game by clicking on the *The Ultimate Doom* from the ChromeOS Application Launcher.  The icon will be located in a group labelled *Linux apps*.  Have Fun!
+
 
 ## Supported Games
+As more games are supported, they will be added to the table below.  *Smoke* scripts look for the exact installer filename listed in this table so if you download a different version, it won't be able to install the game for you.  Create a new [issue](https://github.com/gooseberry/smoke/issues) if the installer listed is no longer available.
 
 | Game | Supported Installer | Ansible Playbook |
 |:--|:--|:--|
@@ -50,17 +53,9 @@ After smoke is installed, you can install any of the supported games by followin
 | [[XCOM: UFO Defense]] | setup_x-com_ufo_defense_1.2_(28046).exe | xcom_ufo_defense.yml |
 | [[XCOM: Terror from the Deep]] | setup_x-com_terror_from_the_deep_2.1_(28046).exe | xcom_tftd.yml |
 
-The installation script will take a few minutes to complete.  Once the it's done, you can start the game by clicking on the *The Ultimate Doom* from the ChromeOS Application Launcher.  The icon will be located in a group labelled *Linux apps*.  Have Fun!
-
-# Additional Information
-This game runs on the GZDoom game engine.  Check out the GZDoom section of this site to see how *Smoke* integrates these games with your system. Also have a look at the official GZDoom website to get more information about how this game engine works.
-
-[GZDoom](https://zdoom.org/downloads)
 
 
 
-## [[Descent II]]
-Descent 2, like its predecessor, brings the idea of 6 degrees of freedom (6dof) to the first person genre.  Fast-paced 3 dimensional mazes that are filled with traps and robots intent on killing anything that moves create an environment designed to leave you lost and wondering which side is up while frantically fighting to stay alive.
 
 ## [[The Dig]]
 The Dig is a brilliant experience that dives us masterfully in a strange, but beautiful alien world, full of secrets and surprises.  The game with such an amazing soundtrack that it was released on CD and is available in record stores as we speak.  The Dig is a masterpiece in gaming, and a work of art.
