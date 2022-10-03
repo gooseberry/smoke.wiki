@@ -1,8 +1,12 @@
 *Descent 2, like its predecessor, brings the idea of 6 degrees of freedom (6dof) to the first person genre. Fast-paced 3 dimensional mazes that are filled with traps and robots intent on killing anything that moves create an environment designed to leave you lost and wondering which side is up while frantically fighting to stay alive.*
 
 <dl>
+  <dt>GOG Store Page</dt>
+  <dd>[Descent 2](https://www.gog.com/en/game/descent_2)</dd>
   <dt>Game Engine</dt>
   <dd>[[DXX-Rebirth]]</dd>
+  <dt>Installer Type</dt>
+  <dd><em>InnoSetup</em> Innoextract is used to extract the game contents.</dd>
 </dl>
 
 # Known Issues
