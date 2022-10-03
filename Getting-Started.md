@@ -31,23 +31,26 @@ Once LDE is fully deployed, you will be presented with a terminal screen.  From 
 
 The commands will take a few minutes to complete.  Once this step is done, you're all set to start installing any of the support GOG.com games onto your Chromebook.  Head on over to the [[Supported Games]] to get started.
 
-# Chrome Flags
+# What did I just do?
+The rest of this page is dedicated to describing what happens with each step outlined above.  It isn't necessary to read this section, but it is here should you be interested in learning more about how this project works.
+
+## Chrome Flags
 
 Hidden or experimental features that are not intended for use by standard users.  These are typically features that Google are testing to be included in future releases and can be enabled through specific flags by opening the Chrome browser and typing `chrome://flags` in the address bar and hitting **enter**.  This opens a new window on your Chromebook titled **Experiments** and as the banner at the top of this window states, some of these experimental flags can negatively impact your ChromeOS experience.  To get the most of the games you install on LDE, this section guides you on how to set two flags: the *Crostini GPU Support* flag, and the *Pointer Lock for Linux Applications* flag.
 
-## Crostini GPU Support
+### Crostini GPU Support
 
 This flag enables the Linux Development Environment to have direct access to the GPU.  This flag is required for Crostini to run OpenGL and other 3D graphic processes on the system.
 
-## Pointer Lock for Linux Applications
+### Pointer Lock for Linux Applications
 
 This flag enables the applications in the Linux container to lock the mouse pointer to the application screen.  This keeps the mouse inside the game screen so that if you cannot scroll past the screen and lose the mouse focus.
 
-# Linux Development Environment - Codename: Crostini
+## Linux Development Environment - Codename: Crostini
 
 Linux was added to ChromeOS as a "developer feature" for users to access common programming tools through the Linux platform from a ChromeOS device.  It didn't take long for ChromeOS users to start exploiting this feature to install games not designed to run on Chromebooks such as Minecraft and Steam.  This project uses this Linux system to install and run various old games (and some newer ones too) on Chromebooks.
 
-# Ansible
+## Ansible
 
 Ansible is a tool developed to automate the installation and configuration of IT infrastructures.  By installing a control node on your Chromebook, you can make use of all the scripts from this repository to automatically configure and deploy games to your system.  This is not the intended purpose of Ansible, but by taking advantage of the design principles behind this program, I believe I have created the easiest and most reliable mechanism for automating the installation of these games.
 
