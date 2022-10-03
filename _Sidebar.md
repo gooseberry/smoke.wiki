@@ -1,4 +1,5 @@
 ### [[Home]]
+* [[Getting Started]]
 ### Supported Games
 * [[Descent II]]
 * [[The Dig]]
