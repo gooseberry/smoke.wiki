@@ -4,7 +4,7 @@
 * [[Descent II]]
 * [[The Dig]]
 * [[Doom II]]
-* [[Epic Pinball]]
+* [[Epic Pinball: The Complete Collection]]
 * [[Final Doom]]
 * [[Gabriel Knight: Sins of the Fathers]]
 * [[Heretic: Shadow of the Serpent Riders]]
