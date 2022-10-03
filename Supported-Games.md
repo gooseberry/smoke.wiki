@@ -24,12 +24,12 @@ ansible-playbook -i hosts doom.yml
 | Game | Supported Installer | Ansible Playbook |
 |:--|:--|:--|
 | [[Descent II]] | setup_descent_2_1.1_(16596).exe | descent2.yml |
-| The Dig | the_dig_en_gog_2_20100.sh | dig.yml |
-| Doom II | setup_doom_ii_with_master_levels_1.9_(28044).exe | doom_2.yml |
-| Epic Pinball: The Complete Collection | epic_pinball_the_complete_collection_en_1_0_16760.sh | epic_pinball.yml |
-| Final Doom | setup_final_doom_1.9_(28044).exe | final_doom.yml |
-| Gabriel Knight: Sins of the Fathers | setup_gabriel_knight_-sins_of_the_fathers_1.1(20239).exe | gk1.yml |
-| Heretic: Shadow of the Serpent Riders | setup_heretic_shadow_of_the_serpent_riders_1.3_(42801).exe | heretic.yml |
+| [[The Dig]] | the_dig_en_gog_2_20100.sh | dig.yml |
+| [[Doom II]] | setup_doom_ii_with_master_levels_1.9_(28044).exe | doom_2.yml |
+| [[Epic Pinball]] | epic_pinball_the_complete_collection_en_1_0_16760.sh | epic_pinball.yml |
+| [[Final Doom]] | setup_final_doom_1.9_(28044).exe | final_doom.yml |
+| [[Gabriel Knight]] | setup_gabriel_knight_-sins_of_the_fathers_1.1(20239).exe | gk1.yml |
+| [[Heretic]] | setup_heretic_shadow_of_the_serpent_riders_1.3_(42801).exe | heretic.yml |
 | Hexen: Beyond Heretic | setup_hexen_beyond_heretic_1.1_(42801).exe | hexen.yml |
 | Indiana Jones and the Fate of Atlantis | indiana_jones_and_the_fate_of_atlantis_en_gog_2_20145.sh | atlantis.yml |
 | The Original Strife: Veteran Edition | the_original_strife_veteran_edition_1_1_1_43197.sh | strife.yml |
