@@ -20,6 +20,11 @@ After smoke is installed, you can install any of the supported games by followin
 
        ansible-playbook -i hosts <Ansible Playbook>
 
+   **Example** The line below will start the script to install Descent II.
+
+       ansible-playbook - i hosts descent2.yml
+
+
 ## Supported Games
 
 | Game | Supported Installer | Ansible Playbook |
