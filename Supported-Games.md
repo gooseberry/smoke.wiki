@@ -23,7 +23,7 @@ ansible-playbook -i hosts doom.yml
 
 | Game | Supported Installer | Ansible Playbook |
 |:--|:--|:--|
-| Descent II | setup_descent_2_1.1_(16596).exe | descent2.yml |
+| [[Descent II]] | setup_descent_2_1.1_(16596).exe | descent2.yml |
 | The Dig | the_dig_en_gog_2_20100.sh | dig.yml |
 | Doom II | setup_doom_ii_with_master_levels_1.9_(28044).exe | doom_2.yml |
 | Epic Pinball: The Complete Collection | epic_pinball_the_complete_collection_en_1_0_16760.sh | epic_pinball.yml |
