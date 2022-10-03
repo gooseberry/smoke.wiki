@@ -11,7 +11,5 @@ The project sets up an Ansible control node within the Linux Environment of a Ch
 * **No Launcher Software**.  Install the game and play the game.  All the supported games will show up in the built-in Chrome App launcher, there is no additional software that tries to manage your library for you.
 * **Optimized Versions**.  When available, a more recent open-source port of the game engine will be installed to replace the old engine for improved user experience.
 
-<dl>
-  <dt>Next:</dt>
-  <dd>[[Getting Started]]</dd>
-</dl>
+| *Previous* | *Next* [[Getting Started]] |
+|:-:|:-:|
