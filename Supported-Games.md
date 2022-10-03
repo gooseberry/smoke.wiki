@@ -10,19 +10,16 @@ If you haven't yet installed smoke, head on over to the [[Home]] page for instru
 
 [[/assets/images/descent-2-files.png|Screenshot of Chromebook files]]
 
+*The screenshot above shows where the **Descent 2** installer needs to be located for **Smoke** to find it.*
+
 The table of [Supported Games](#supported-games) below indicates the exact filename *Smoke* will look for to install the game.  It will not work if you have a different version of the file.
 
-## 
+## Running the script
+The script must be run from the *Linux Environment*.  Open up the *Term* app from the Chrome App Launcher and change to the *smoke* working directory.
 
-   Always download the *Linux* version of the installer when available.  If there is no Linux version, the scripts will look for the offline backup installers.
+    cd ~/git/smoke
 
-1. Move the installer to **Linux files** within your Chromebook.
-1. Start the Terminal App.
-1. CD into the directory *Smoke* directory
-
-       cd ~/git/smoke
-
-1. Run the command, making sure to replace the ansible playbook filename of the game you are installing.
+From this directory, you can then run the **ansible** command to install and configure your system to run your game.
 
        ansible-playbook -i hosts <Ansible Playbook>
 
