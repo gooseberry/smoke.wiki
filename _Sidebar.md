@@ -16,7 +16,7 @@
 * [[Sam and Max]]
 * [[Screamer 2]]
 * [[Theme Hospital]]
-* [[Tie Fighter Collector's CD-ROM (1995)]]
+* [[Tie Fighter]]
 * [[Torchlight II]]
 * [[The Ultimate Doom]]
 * [[XCOM UFO Defense]]
