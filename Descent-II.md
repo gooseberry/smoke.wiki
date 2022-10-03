@@ -5,8 +5,6 @@
   <dd><a href="https://www.gog.com/en/game/descent_2">Descent 2</a></dd>
   <dt>Game Engine</dt>
   <dd>[[DXX-Rebirth]]</dd>
-  <dt>Installer Type</dt>
-  <dd><em>Windows Offline Backup Installer</em> Innoextract is used to extract the game contents.</dd>
 </dl>
 
 # Known Issues
