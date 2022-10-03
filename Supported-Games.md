@@ -3,10 +3,14 @@
 # Requirements
 If you haven't yet installed smoke, head on over to the [[Home]] page for instructions on how to get Smoke running on your Chromebook.  You'll find instructions on how to get your ChromeOS device ready to install this game.  After you've done that, follow the instructions below to get the game installed.
 
-# Instructions
-After smoke is installed, you can install any of the supported games by following the steps below.  
+# Instructions  
 
-1. Download the installer for the game you wish to install from your [GOG Library](https://www.gog.com/en/account).
+## Install File
+*Smoke* requires the GOG OFFLINE installer files to be present on your Chromebook, in the *Linux files* folder.  If a *Linux* installer is available for the game, you need that version of the installer.  Only when there are no *Linux* installers provided by GOG will this system look for the *Windows* backup offline installers.
+
+The table of [Supported Games](#supported-games) below indicates the exact filename *Smoke* will look for to install the game.  It will not work if you have a different version of the file.
+
+## 
 
    Always download the *Linux* version of the installer when available.  If there is no Linux version, the scripts will look for the offline backup installers.
 
@@ -27,7 +31,7 @@ After smoke is installed, you can install any of the supported games by followin
 The installation script will take a few minutes to complete.  Once the it's done, you can start the game by clicking on the *The Ultimate Doom* from the ChromeOS Application Launcher.  The icon will be located in a group labelled *Linux apps*.  Have Fun!
 
 
-## Supported Games
+# Supported Games
 As more games are supported, they will be added to the table below.  *Smoke* scripts look for the exact installer filename listed in this table so if you download a different version, it won't be able to install the game for you.  Create a new [issue](https://github.com/gooseberry/smoke/issues) if the installer listed is no longer available.
 
 | Game | Supported Installer | Ansible Playbook |
