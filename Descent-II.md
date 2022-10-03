@@ -3,7 +3,7 @@
 # Game Details
 This game runs on the DXX-Rebirth game engine.  Check out the DXX-Rebirth section of this site to see how *Smoke* integrates these games with your system. Also have a look at the official DXX-Rebirth website to get more information about how this game engine works.
 
-[d2x-rebirth <i class="fas fa-external-link-alt"></i>](https://www.dxx-rebirth.com)
+[DXX-Rebirth <i class="fas fa-external-link-alt"></i>](https://www.dxx-rebirth.com)
 
 # Known Issues
 
