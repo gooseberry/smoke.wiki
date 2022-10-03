@@ -55,3 +55,6 @@ Linux was added to ChromeOS as a "developer feature" for users to access common 
 Ansible is a tool developed to automate the installation and configuration of IT infrastructures.  By installing a control node on your Chromebook, you can make use of all the scripts from this repository to automatically configure and deploy games to your system.  This is not the intended purpose of Ansible, but by taking advantage of the design principles behind this program, I believe I have created the easiest and most reliable mechanism for automating the installation of these games.
 
 Enjoy the features offered by this project and if you're interested in learning more, make sure to check out the [[Under the Hood]] section.
+
+| *Previous* [[Home]] | *Next* [[Supported Games]] |
+|:-:|:-:|
