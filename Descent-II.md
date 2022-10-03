@@ -6,7 +6,7 @@
   <dt>Game Engine</dt>
   <dd>[[DXX-Rebirth]]</dd>
   <dt>Installer Type</dt>
-  <dd><em>InnoSetup</em> Innoextract is used to extract the game contents.</dd>
+  <dd><em>Windows Offline Backup Installer</em> Innoextract is used to extract the game contents.</dd>
 </dl>
 
 # Known Issues
