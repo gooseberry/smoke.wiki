@@ -13,7 +13,7 @@
 * [[The Original Strife]]
 * [[Quake 2]]
 * [[Quake]]
-* [[Sam & Max]]
+* [[Sam and Max]]
 * [[Screamer 2]]
 * [[Theme Hospital]]
 * [[Tie Fighter Collector's CD-ROM (1995)]]
