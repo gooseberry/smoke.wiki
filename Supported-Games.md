@@ -8,7 +8,7 @@ After smoke is installed, you can install any of the supported games by followin
 
 1. Download the installer for the game you wish to install from your [GOG Library](https://www.gog.com/en/account).
 
-   Always download the *Linux* version of the installer when available.  If there is no Linux version, the scripts will look for the offline backup installers.  
+   Always download the *Linux* version of the installer when available.  If there is no Linux version, the scripts will look for the offline backup installers.
 
 1. Move the installer to **Linux files** within your Chromebook.
 1. Start the Terminal App.
