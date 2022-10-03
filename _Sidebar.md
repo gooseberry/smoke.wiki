@@ -1,6 +1,6 @@
 ### [[Home]]
 * [[Getting Started]]
-### Supported Games
+### [[Supported Games]]
 * [[Descent II]]
 * [[The Dig]]
 * [[Doom II]]
