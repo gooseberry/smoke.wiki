@@ -13,7 +13,7 @@
 * [[The Original Strife: Veteran Edition]]
 * [[Quake 2]]
 * [[Quake]]
-* [[Sam and Max: Hit the Road]]
+* [[Sam & Max: Hit the Road]]
 * [[Screamer 2]]
 * [[Theme Hospital]]
 * [[Tie Fighter Collector's CD-ROM (1995)]]
