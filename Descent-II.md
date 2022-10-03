@@ -1,7 +1,8 @@
 *Descent 2, like its predecessor, brings the idea of 6 degrees of freedom (6dof) to the first person genre. Fast-paced 3 dimensional mazes that are filled with traps and robots intent on killing anything that moves create an environment designed to leave you lost and wondering which side is up while frantically fighting to stay alive.*
 
-Engine
-: [[DXX-Rebirth]]
+<dl>
+  <dt>Engine</dt>
+  <dd>DXX-Rebirth</dd>
 
 # Requirements
 If you haven't yet installed smoke, head on over to the [[Home]] page for instructions on how to get Smoke running on your Chromebook.  You'll find instructions on how to get your ChromeOS device ready to install this game.  After you've done that, follow the instructions below to get the game installed.
