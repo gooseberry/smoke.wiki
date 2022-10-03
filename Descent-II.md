@@ -2,7 +2,7 @@
 
 <dl>
   <dt>GOG Store Page</dt>
-  <dd>[Descent 2](https://www.gog.com/en/game/descent_2)</dd>
+  <dd><a href="https://www.gog.com/en/game/descent_2">Descent 2</a></dd>
   <dt>Game Engine</dt>
   <dd>[[DXX-Rebirth]]</dd>
   <dt>Installer Type</dt>
