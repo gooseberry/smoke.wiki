@@ -10,6 +10,8 @@ If you haven't yet installed smoke, head on over to the [[Home]] page for instru
 
 The table of [Supported Games](#supported-games) below indicates the exact filename *Smoke* will look for to install the game.  It will not work if you have a different version of the file.
 
+[[/assets/images/desent-2-files.png|Screenshot of Chromebook files]]
+
 ## 
 
    Always download the *Linux* version of the installer when available.  If there is no Linux version, the scripts will look for the offline backup installers.
