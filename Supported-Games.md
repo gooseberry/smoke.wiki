@@ -10,17 +10,15 @@ After smoke is installed, you can install any of the supported games by followin
 
    Always download the *Linux* version of the installer when available.  If there is no Linux version, the scripts will look for the offline backup installers.  
 
-1. Select *The Ultimate Doom* from your library to expand the download options.
-1. Click on the link under *DOWNLOAD OFFLINE BACKUP GAME INSTALLERS*.  This will download **setup_the_ultimate_doom_1.9_(28044).exe** to your **Downloads** folder.
-1. Once the download completes, open the **Files** app and browse to the **Downloads** folder.
-1. Drag the installer into the **Linux files** folder to copy it to your **crostini** home directory.
+1. Move the installer to **Linux files** within your Chromebook.
 1. Start the Terminal App.
-1. Copy and paste the following two commands onto the terminal to install **The Ultimate Doom**.
+1. CD into the directory *Smoke* directory
 
-~~~bash
-cd ~/git/smoke
-ansible-playbook -i hosts doom.yml
-~~~
+       cd ~/git/smoke
+
+1. Run the command, making sure to replace the ansible playbook filename of the game you are installing.
+
+       ansible-playbook -i hosts <Ansible Playbook>
 
 ## Supported Games
 
