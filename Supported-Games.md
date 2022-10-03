@@ -8,9 +8,9 @@ If you haven't yet installed smoke, head on over to the [[Home]] page for instru
 ## Install File
 *Smoke* requires the GOG OFFLINE installer files to be present on your Chromebook, in the *Linux files* folder.  If a *Linux* installer is available for the game, you need that version of the installer.  Only when there are no *Linux* installers provided by GOG will this system look for the *Windows* backup offline installers.
 
-The table of [Supported Games](#supported-games) below indicates the exact filename *Smoke* will look for to install the game.  It will not work if you have a different version of the file.
-
 [[/assets/images/descent-2-files.png|Screenshot of Chromebook files]]
+
+The table of [Supported Games](#supported-games) below indicates the exact filename *Smoke* will look for to install the game.  It will not work if you have a different version of the file.
 
 ## 
 
