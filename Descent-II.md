@@ -4,7 +4,7 @@ Sample: Descent2
 
 [game]:Descent-2
 
-%Sample
+[%Sample]
 
 This is a page for [game]
 
