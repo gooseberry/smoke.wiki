@@ -17,8 +17,15 @@ This is a page for [game]
   <dd>[[DXX-Rebirth]]</dd>
 </dl>
 
+[DXX-Rebirth]
+
 # Known Issues
 
 ## Missing videos
 
 Certain Descent movies are not playing, namely the robot introduction video at the beginning of each level and the descent escape videos.  This is related to a known problem introduced with PhysFS 3 and the d2x-rebirth version 0.58.  Details are available on the related [GitHub Issue <i class="fas fa-external-link-alt"></i>](https://github.com/dxx-rebirth/dxx-rebirth/issues/379)
+
+
+[ScummVM]: https://www.scummvm.org
+[DOSBox]: https://www.dosbox.com
+[DXX-Rebirth]: https://www.dxx-rebirth.com
