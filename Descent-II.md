@@ -12,6 +12,8 @@ Sample: Descent2
 
 {{ page.meta.Sample }}
 
+[{{ repo.full_name }}]({{ repo.html_url }})
+
 This is a page for [game]
 
 *Descent 2, like its predecessor, brings the idea of 6 degrees of freedom (6dof) to the first person genre. Fast-paced 3 dimensional mazes that are filled with traps and robots intent on killing anything that moves create an environment designed to leave you lost and wondering which side is up while frantically fighting to stay alive.*
