@@ -6,7 +6,7 @@ Sample: Descent2
 
 [%Sample]
 
-{{ Sample }}
+{{ page.meta.Sample }}
 
 This is a page for [game]
 
